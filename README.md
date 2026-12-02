@@ -18,14 +18,41 @@ Simple OpenID Connect and OAuth 2.0 provider that lets users sign in to your app
 | **Source** | [https://github.com/pocket-id/pocket-id](https://github.com/pocket-id/pocket-id) |
 | **Website** | [https://pocket-id.org/](https://pocket-id.org/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | Official upstream Pocket ID FreeBSD binary (tracks latest release). | Most users — recommended. |
-| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+## First start and setup
+
+Set `APP_URL` to the exact URL browsers use to reach Pocket ID (for example
+`https://auth.example.com`), because WebAuthn passkeys are bound to that
+domain and require HTTPS outside `localhost`. When running behind a reverse
+proxy, set `TRUST_PROXY=true`.
+
+Open `<APP_URL>/setup` on first boot to create the initial administrator
+account and register your passkey.
+
+## Encryption key, data, and CLI recovery
+
+If neither `ENCRYPTION_KEY` nor `ENCRYPTION_KEY_FILE` is set in the
+environment or `/config/.env` on first start, the launcher generates a
+32-byte key (`openssl rand -base64 32`) and stores it in `/config/.env`
+(mode `0600`). Back up `/config`: losing `ENCRYPTION_KEY` makes encrypted
+fields in the database unreadable.
+
+By default Pocket ID uses an embedded SQLite database at
+`/config/data/pocket-id.db` and stores uploads in `/config/data/uploads`.
+To use PostgreSQL instead, set `DB_CONNECTION_STRING` to a
+`postgres://user:password@host:5432/pocket_id` URL.
+
+Pocket ID CLI subcommands (such as account recovery when a passkey is lost)
+run in `/config` as `bsd` via `podman exec`:
+
+```sh
+podman exec pocket-id pocket-id one-time-access-token <username-or-email>
+```
+
+Pocket ID also binds an internal actor listener on port `1414` for
+multi-node clustering; single-instance deployments do not need to publish it.
 
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -120,6 +147,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Pocket ID** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install pocket-id
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -173,39 +208,12 @@ Open `http://<server>:1411` from another machine (the server's own browser can't
 |------|----------|-------------|
 | `1411` | TCP | Web UI and OIDC provider |
 
-## First start and setup
-
-Set `APP_URL` to the exact URL browsers use to reach Pocket ID (for example
-`https://auth.example.com`), because WebAuthn passkeys are bound to that
-domain and require HTTPS outside `localhost`. When running behind a reverse
-proxy, set `TRUST_PROXY=true`.
-
-Open `<APP_URL>/setup` on first boot to create the initial administrator
-account and register your passkey.
-
-## Encryption key, data, and CLI recovery
-
-If neither `ENCRYPTION_KEY` nor `ENCRYPTION_KEY_FILE` is set in the
-environment or `/config/.env` on first start, the launcher generates a
-32-byte key (`openssl rand -base64 32`) and stores it in `/config/.env`
-(mode `0600`). Back up `/config`: losing `ENCRYPTION_KEY` makes encrypted
-fields in the database unreadable.
-
-By default Pocket ID uses an embedded SQLite database at
-`/config/data/pocket-id.db` and stores uploads in `/config/data/uploads`.
-To use PostgreSQL instead, set `DB_CONNECTION_STRING` to a
-`postgres://user:password@host:5432/pocket_id` URL.
-
-Pocket ID CLI subcommands (such as account recovery when a passkey is lost)
-run in `/config` as `bsd` via `podman exec`:
-
-```sh
-podman exec pocket-id pocket-id one-time-access-token <username-or-email>
-```
-
-Pocket ID also binds an internal actor listener on port `1414` for
-multi-node clustering; single-instance deployments do not need to publish it.
-
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | Official upstream Pocket ID FreeBSD binary (tracks latest release). | Most users — recommended. |
+| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
