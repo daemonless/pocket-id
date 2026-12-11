@@ -22,3 +22,4 @@ cit:
   port: 1411
   health: /healthz
   ready: "Server listening"
+  secure_context: true
