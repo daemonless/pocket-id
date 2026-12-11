@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T12:37:58Z",
+  "generated": "2026-12-11T00:26:37Z",
   "image": "pocket-id",
   "tags": {
     "latest-aarch64": {
-      "app_version": "v2.19.3",
+      "app_version": "v3.0.0",
       "arch": "aarch64",
-      "generated": "2026-12-03T12:35:07Z",
+      "generated": "2026-12-11T00:24:02Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -210,7 +210,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -266,14 +266,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -309,92 +309,92 @@
           {
             "name": "github.com/aws/aws-sdk-go-v2",
             "purl": "",
-            "version": "v1.47.4"
+            "version": "v1.48.2"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream",
             "purl": "",
-            "version": "v1.7.24"
+            "version": "v1.7.29"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/config",
             "purl": "",
-            "version": "v1.33.10"
+            "version": "v1.33.23"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/credentials",
             "purl": "",
-            "version": "v1.20.10"
+            "version": "v1.21.5"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/feature/ec2/imds",
             "purl": "",
-            "version": "v1.20.4"
+            "version": "v1.20.11"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/internal/configsources",
             "purl": "",
-            "version": "v1.5.7"
+            "version": "v1.5.14"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/internal/endpoints/v2",
             "purl": "",
-            "version": "v2.8.7"
+            "version": "v2.8.14"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/internal/v4a",
             "purl": "",
-            "version": "v1.5.7"
+            "version": "v1.5.14"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding",
             "purl": "",
-            "version": "v1.13.22"
+            "version": "v1.13.27"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/internal/checksum",
             "purl": "",
-            "version": "v1.11.8"
+            "version": "v1.11.15"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/internal/presigned-url",
             "purl": "",
-            "version": "v1.14.7"
+            "version": "v1.14.14"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/internal/s3shared",
             "purl": "",
-            "version": "v1.20.7"
+            "version": "v1.20.14"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/s3",
             "purl": "",
-            "version": "v1.114.5"
+            "version": "v1.117.0"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/signin",
             "purl": "",
-            "version": "v1.10.5"
+            "version": "v1.14.2"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/sso",
             "purl": "",
-            "version": "v1.38.5"
+            "version": "v1.39.7"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/ssooidc",
             "purl": "",
-            "version": "v1.43.5"
+            "version": "v1.44.7"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/sts",
             "purl": "",
-            "version": "v1.51.5"
+            "version": "v1.53.2"
           },
           {
             "name": "github.com/aws/smithy-go",
             "purl": "",
-            "version": "v1.28.6"
+            "version": "v1.28.11"
           },
           {
             "name": "github.com/beorn7/perks",
@@ -402,24 +402,29 @@
             "version": "v1.0.1"
           },
           {
-            "name": "github.com/bits-and-blooms/bitset",
-            "purl": "",
-            "version": "v1.25.0"
-          },
-          {
             "name": "github.com/boxes-ltd/imaging",
             "purl": "",
             "version": "v1.7.5"
           },
           {
+            "name": "github.com/brunoga/deep",
+            "purl": "",
+            "version": "v1.3.1"
+          },
+          {
             "name": "github.com/caarlos0/env/v11",
             "purl": "",
-            "version": "v11.4.1"
+            "version": "v11.4.2"
           },
           {
             "name": "github.com/cenkalti/backoff/v5",
             "purl": "",
             "version": "v5.0.3"
+          },
+          {
+            "name": "github.com/cenkalti/backoff/v7",
+            "purl": "",
+            "version": "v7.0.3"
           },
           {
             "name": "github.com/cespare/xxhash/v2",
@@ -442,49 +447,9 @@
             "version": "v0.0.0-20180920195336-8147d86e83ec"
           },
           {
-            "name": "github.com/dsoprea/go-exif",
-            "purl": "",
-            "version": "v0.0.0-20230826092837-6579e82b732d"
-          },
-          {
-            "name": "github.com/dsoprea/go-exif/v2",
-            "purl": "",
-            "version": "v2.0.0-20230826092837-6579e82b732d"
-          },
-          {
-            "name": "github.com/dsoprea/go-iptc",
-            "purl": "",
-            "version": "v0.0.0-20200610044640-bc9ca208b413"
-          },
-          {
-            "name": "github.com/dsoprea/go-jpeg-image-structure",
-            "purl": "",
-            "version": "v0.0.0-20221012074422-4f3f7e934102"
-          },
-          {
-            "name": "github.com/dsoprea/go-logging",
-            "purl": "",
-            "version": "v0.0.0-20200710184922-b02d349568dd"
-          },
-          {
-            "name": "github.com/dsoprea/go-photoshop-info-format",
-            "purl": "",
-            "version": "v0.0.0-20200610045659-121dd752914d"
-          },
-          {
-            "name": "github.com/dsoprea/go-png-image-structure",
-            "purl": "",
-            "version": "v0.0.0-20210512210324-29b889a6093d"
-          },
-          {
-            "name": "github.com/dsoprea/go-utility",
-            "purl": "",
-            "version": "v0.0.0-20221003172846-a3e1774ef349"
-          },
-          {
             "name": "github.com/dunglas/go-urlpattern",
             "purl": "",
-            "version": "v1.0.0"
+            "version": "v1.0.1"
           },
           {
             "name": "github.com/dunglas/httpsfv",
@@ -514,12 +479,17 @@
           {
             "name": "github.com/gabriel-vasile/mimetype",
             "purl": "",
-            "version": "v1.4.15"
+            "version": "v1.4.16"
+          },
+          {
+            "name": "github.com/getkin/kin-openapi",
+            "purl": "",
+            "version": "v0.153.0"
           },
           {
             "name": "github.com/gin-contrib/slog",
             "purl": "",
-            "version": "v1.2.3"
+            "version": "v1.2.5"
           },
           {
             "name": "github.com/gin-contrib/sse",
@@ -537,14 +507,9 @@
             "version": "v1.5.8"
           },
           {
-            "name": "github.com/go-errors/errors",
+            "name": "github.com/go-fuego/fuego",
             "purl": "",
-            "version": "v1.5.1"
-          },
-          {
-            "name": "github.com/go-jose/go-jose/v4",
-            "purl": "",
-            "version": "v4.1.6"
+            "version": "v0.21.0"
           },
           {
             "name": "github.com/go-ldap/ldap/v3",
@@ -562,6 +527,11 @@
             "version": "v1.2.2"
           },
           {
+            "name": "github.com/go-openapi/jsonpointer",
+            "purl": "",
+            "version": "v1.0.1"
+          },
+          {
             "name": "github.com/go-playground/locales",
             "purl": "",
             "version": "v0.14.2"
@@ -574,7 +544,7 @@
           {
             "name": "github.com/go-playground/validator/v10",
             "purl": "",
-            "version": "v10.30.5"
+            "version": "v10.30.6"
           },
           {
             "name": "github.com/go-viper/mapstructure/v2",
@@ -589,12 +559,7 @@
           {
             "name": "github.com/go-webauthn/x",
             "purl": "",
-            "version": "v0.3.1"
-          },
-          {
-            "name": "github.com/go-xmlfmt/xmlfmt",
-            "purl": "",
-            "version": "v1.1.3"
+            "version": "v0.4.1"
           },
           {
             "name": "github.com/goccy/go-yaml",
@@ -617,29 +582,14 @@
             "version": "v5.3.1"
           },
           {
-            "name": "github.com/golang-migrate/migrate/v4",
-            "purl": "",
-            "version": "v4.20.1"
-          },
-          {
-            "name": "github.com/golang/geo",
-            "purl": "",
-            "version": "v0.0.0-20260818125358-b200a1149890"
-          },
-          {
-            "name": "github.com/google/go-github/v39",
-            "purl": "",
-            "version": "v39.2.0"
-          },
-          {
-            "name": "github.com/google/go-querystring",
-            "purl": "",
-            "version": "v1.2.0"
-          },
-          {
             "name": "github.com/google/go-tpm",
             "purl": "",
             "version": "v0.9.8"
+          },
+          {
+            "name": "github.com/google/jsonschema-go",
+            "purl": "",
+            "version": "v0.4.3"
           },
           {
             "name": "github.com/google/uuid",
@@ -647,14 +597,14 @@
             "version": "v1.6.0"
           },
           {
-            "name": "github.com/grpc-ecosystem/grpc-gateway/v2",
+            "name": "github.com/gorilla/schema",
             "purl": "",
-            "version": "v2.31.0"
+            "version": "v1.4.1"
           },
           {
-            "name": "github.com/h2non/filetype",
+            "name": "github.com/grpc-ecosystem/grpc-gateway/v2",
             "purl": "",
-            "version": "v1.1.3"
+            "version": "v2.34.0"
           },
           {
             "name": "github.com/hashicorp/go-cleanhttp",
@@ -669,17 +619,17 @@
           {
             "name": "github.com/italypaleale/francis",
             "purl": "",
-            "version": "v0.2.1"
+            "version": "v0.3.0"
           },
           {
             "name": "github.com/italypaleale/go-kit",
             "purl": "",
-            "version": "v1.6.0"
+            "version": "v1.9.0"
           },
           {
             "name": "github.com/italypaleale/go-sql-utils",
             "purl": "",
-            "version": "v0.3.12"
+            "version": "v0.3.14"
           },
           {
             "name": "github.com/jackc/pgerrcode",
@@ -699,12 +649,12 @@
           {
             "name": "github.com/jackc/pgx/v5",
             "purl": "",
-            "version": "v5.11.0"
+            "version": "v5.13.0"
           },
           {
             "name": "github.com/jackc/puddle/v2",
             "purl": "",
-            "version": "v2.2.2"
+            "version": "v2.2.3"
           },
           {
             "name": "github.com/jaegertracing/jaeger-idl",
@@ -749,7 +699,7 @@
           {
             "name": "github.com/lestrrat-go/dsig",
             "purl": "",
-            "version": "v1.4.0"
+            "version": "v1.5.0"
           },
           {
             "name": "github.com/lestrrat-go/httpcc",
@@ -764,7 +714,7 @@
           {
             "name": "github.com/lestrrat-go/jwx/v4",
             "purl": "",
-            "version": "v4.6.0"
+            "version": "v4.7.2"
           },
           {
             "name": "github.com/lestrrat-go/option/v2",
@@ -777,14 +727,9 @@
             "version": "v3.0.0-alpha1"
           },
           {
-            "name": "github.com/lib/pq",
-            "purl": "",
-            "version": "v1.12.3"
-          },
-          {
             "name": "github.com/libtnb/sqlite",
             "purl": "",
-            "version": "v1.2.2"
+            "version": "v1.3.0"
           },
           {
             "name": "github.com/lmittmann/tint",
@@ -797,14 +742,19 @@
             "version": "v0.0.24"
           },
           {
-            "name": "github.com/mattn/go-sqlite3",
+            "name": "github.com/mfridman/interpolate",
             "purl": "",
-            "version": "v1.14.52"
+            "version": "v0.2.0"
           },
           {
             "name": "github.com/mileusna/useragent",
             "purl": "",
             "version": "v1.3.5"
+          },
+          {
+            "name": "github.com/modelcontextprotocol/go-sdk",
+            "purl": "",
+            "version": "v1.9.0"
           },
           {
             "name": "github.com/mohae/deepcopy",
@@ -817,14 +767,14 @@
             "version": "v0.0.0-20191010083416-a7dc8b61c822"
           },
           {
+            "name": "github.com/nationallibraryofnorway/whatwg-url",
+            "purl": "",
+            "version": "v0.9.1"
+          },
+          {
             "name": "github.com/ncruces/go-strftime",
             "purl": "",
             "version": "v1.1.0"
-          },
-          {
-            "name": "github.com/nlnwa/whatwg-url",
-            "purl": "",
-            "version": "v0.6.2"
           },
           {
             "name": "github.com/openzipkin/zipkin-go",
@@ -849,7 +799,7 @@
           {
             "name": "github.com/oschwald/maxminddb-golang/v2",
             "purl": "",
-            "version": "v2.8.0"
+            "version": "v2.9.1"
           },
           {
             "name": "github.com/pelletier/go-toml/v2",
@@ -874,12 +824,17 @@
           {
             "name": "github.com/pocket-id/fosite",
             "purl": "",
-            "version": "v1.4.3"
+            "version": "v1.9.0"
           },
           {
             "name": "github.com/pocket-id/pocket-id/backend",
             "purl": "",
             "version": ""
+          },
+          {
+            "name": "github.com/pressly/goose/v3",
+            "purl": "",
+            "version": "v3.30.2"
           },
           {
             "name": "github.com/prometheus/client_golang",
@@ -904,7 +859,7 @@
           {
             "name": "github.com/prometheus/procfs",
             "purl": "",
-            "version": "v0.22.0"
+            "version": "v0.23.0"
           },
           {
             "name": "github.com/quic-go/qpack",
@@ -914,7 +869,7 @@
           {
             "name": "github.com/quic-go/quic-go",
             "purl": "",
-            "version": "v0.64.1"
+            "version": "v0.66.0"
           },
           {
             "name": "github.com/quic-go/webtransport-go",
@@ -932,9 +887,24 @@
             "version": "v3.0.1"
           },
           {
+            "name": "github.com/santhosh-tekuri/jsonschema/v6",
+            "purl": "",
+            "version": "v6.0.3"
+          },
+          {
             "name": "github.com/seatgeek/logrus-gelf-formatter",
             "purl": "",
             "version": "v0.0.0-20210414080842-5b05eb8ff761"
+          },
+          {
+            "name": "github.com/segmentio/asm",
+            "purl": "",
+            "version": "v1.2.1"
+          },
+          {
+            "name": "github.com/segmentio/encoding",
+            "purl": "",
+            "version": "v0.5.4"
           },
           {
             "name": "github.com/sirupsen/logrus",
@@ -949,7 +919,7 @@
           {
             "name": "github.com/spf13/pflag",
             "purl": "",
-            "version": "v1.0.10"
+            "version": "v1.1.0"
           },
           {
             "name": "github.com/tinylib/msgp",
@@ -977,9 +947,9 @@
             "version": "v0.8.4"
           },
           {
-            "name": "github.com/zitadel/exifremove",
+            "name": "github.com/yosida95/uritemplate/v3",
             "purl": "",
-            "version": "v0.1.0"
+            "version": "v3.0.2"
           },
           {
             "name": "go.mongodb.org/mongo-driver/v2",
@@ -989,7 +959,7 @@
           {
             "name": "go.opentelemetry.io/auto/sdk",
             "purl": "",
-            "version": "v1.2.1"
+            "version": "v1.2.2"
           },
           {
             "name": "go.opentelemetry.io/contrib/bridges/otelslog",
@@ -1014,32 +984,32 @@
           {
             "name": "go.opentelemetry.io/contrib/instrumentation/net/http/httptrace/otelhttptrace",
             "purl": "",
-            "version": "v0.72.0"
+            "version": "v0.73.0"
           },
           {
             "name": "go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp",
             "purl": "",
-            "version": "v0.72.0"
+            "version": "v0.73.0"
           },
           {
             "name": "go.opentelemetry.io/contrib/propagators/b3",
             "purl": "",
-            "version": "v1.47.0"
+            "version": "v1.48.0"
           },
           {
             "name": "go.opentelemetry.io/contrib/propagators/jaeger",
             "purl": "",
-            "version": "v1.47.0"
+            "version": "v1.48.0"
           },
           {
             "name": "go.opentelemetry.io/contrib/samplers/jaegerremote",
             "purl": "",
-            "version": "v0.38.0"
+            "version": "v0.39.0"
           },
           {
             "name": "go.opentelemetry.io/otel",
             "purl": "",
-            "version": "v1.47.0"
+            "version": "v1.48.0"
           },
           {
             "name": "go.opentelemetry.io/otel/exporters/jaeger",
@@ -1069,7 +1039,7 @@
           {
             "name": "go.opentelemetry.io/otel/exporters/otlp/otlptrace",
             "purl": "",
-            "version": "v1.47.0"
+            "version": "v1.48.0"
           },
           {
             "name": "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc",
@@ -1079,7 +1049,7 @@
           {
             "name": "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp",
             "purl": "",
-            "version": "v1.47.0"
+            "version": "v1.48.0"
           },
           {
             "name": "go.opentelemetry.io/otel/exporters/prometheus",
@@ -1104,22 +1074,22 @@
           {
             "name": "go.opentelemetry.io/otel/exporters/zipkin",
             "purl": "",
-            "version": "v1.47.0"
+            "version": "v1.48.0"
           },
           {
             "name": "go.opentelemetry.io/otel/log",
             "purl": "",
-            "version": "v1.47.0"
+            "version": "v1.48.0"
           },
           {
             "name": "go.opentelemetry.io/otel/metric",
             "purl": "",
-            "version": "v1.47.0"
+            "version": "v1.48.0"
           },
           {
             "name": "go.opentelemetry.io/otel/sdk",
             "purl": "",
-            "version": "v1.47.0"
+            "version": "v1.48.0"
           },
           {
             "name": "go.opentelemetry.io/otel/sdk/log",
@@ -1129,12 +1099,17 @@
           {
             "name": "go.opentelemetry.io/otel/sdk/metric",
             "purl": "",
-            "version": "v1.47.0"
+            "version": "v1.48.0"
+          },
+          {
+            "name": "go.opentelemetry.io/otel/sdk/trace/x",
+            "purl": "",
+            "version": "v0.1.1"
           },
           {
             "name": "go.opentelemetry.io/otel/trace",
             "purl": "",
-            "version": "v1.47.0"
+            "version": "v1.48.0"
           },
           {
             "name": "go.opentelemetry.io/proto/otlp",
@@ -1142,34 +1117,44 @@
             "version": "v1.11.1"
           },
           {
-            "name": "golang.org/x/crypto",
+            "name": "go.uber.org/multierr",
             "purl": "",
-            "version": "v0.59.0"
+            "version": "v1.11.0"
           },
           {
-            "name": "golang.org/x/crypto/openpgp",
+            "name": "go.yaml.in/yaml/v4",
             "purl": "",
-            "version": "v0.1.0-deprecated"
+            "version": "v4.0.0"
+          },
+          {
+            "name": "golang.org/x/crypto",
+            "purl": "",
+            "version": "v0.60.0"
           },
           {
             "name": "golang.org/x/exp",
             "purl": "",
-            "version": "v0.0.0-20261011100332-faecfb24eb49"
+            "version": "v0.0.0-20261124000051-d6646c509b6d"
           },
           {
             "name": "golang.org/x/image",
             "purl": "",
-            "version": "v0.47.0"
+            "version": "v0.48.0"
+          },
+          {
+            "name": "golang.org/x/mod",
+            "purl": "",
+            "version": "v0.43.0"
           },
           {
             "name": "golang.org/x/net",
             "purl": "",
-            "version": "v0.62.0"
+            "version": "v0.63.0"
           },
           {
             "name": "golang.org/x/oauth2",
             "purl": "",
-            "version": "v0.37.0"
+            "version": "v0.38.0"
           },
           {
             "name": "golang.org/x/sync",
@@ -1194,17 +1179,17 @@
           {
             "name": "google.golang.org/genproto/googleapis/api",
             "purl": "",
-            "version": "v0.0.0-20261005182115-fad411399dd8"
+            "version": "v0.0.0-20261208174415-ec42e8b014cb"
           },
           {
             "name": "google.golang.org/genproto/googleapis/rpc",
             "purl": "",
-            "version": "v0.0.0-20261005182115-fad411399dd8"
+            "version": "v0.0.0-20261208174415-ec42e8b014cb"
           },
           {
             "name": "google.golang.org/grpc",
             "purl": "",
-            "version": "v1.84.0"
+            "version": "v1.85.0"
           },
           {
             "name": "google.golang.org/protobuf",
@@ -1212,9 +1197,9 @@
             "version": "v1.36.12"
           },
           {
-            "name": "gopkg.in/yaml.v2",
+            "name": "gopkg.in/yaml.v3",
             "purl": "",
-            "version": "v2.4.0"
+            "version": "v3.0.1"
           },
           {
             "name": "gorm.io/driver/postgres",
@@ -1234,12 +1219,12 @@
           {
             "name": "k8s.io/utils",
             "purl": "",
-            "version": "v0.0.0-20260707023825-cf1189d6abe3"
+            "version": "v0.0.0-20261023123148-ca04ba58ecab"
           },
           {
             "name": "modernc.org/libc",
             "purl": "",
-            "version": "v1.79.1"
+            "version": "v1.82.14"
           },
           {
             "name": "modernc.org/mathutil",
@@ -1249,12 +1234,12 @@
           {
             "name": "modernc.org/memory",
             "purl": "",
-            "version": "v1.12.1"
+            "version": "v1.13.1"
           },
           {
             "name": "modernc.org/sqlite",
             "purl": "",
-            "version": "v1.61.0"
+            "version": "v1.63.0"
           },
           {
             "name": "stdlib",
@@ -1273,20 +1258,20 @@
       "summary": {
         "dotnet": 0,
         "freebsd": 40,
-        "go": 194,
+        "go": 191,
         "java": 0,
         "node": 0,
         "php": 0,
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 234
+        "total": 231
       }
     },
     "pkg-aarch64": {
       "app_version": "2.19.2",
       "arch": "aarch64",
-      "generated": "2026-12-03T12:35:12Z",
+      "generated": "2026-12-11T00:24:06Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1351,7 +1336,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1470,7 +1455,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1491,7 +1476,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1547,14 +1532,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -2569,7 +2554,7 @@
     "pkg-latest-aarch64": {
       "app_version": "2.19.2",
       "arch": "aarch64",
-      "generated": "2026-12-03T12:35:16Z",
+      "generated": "2026-12-11T00:24:10Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2634,7 +2619,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -2753,7 +2738,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -2774,7 +2759,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -2830,21 +2815,21 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
