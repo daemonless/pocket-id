@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-11T20:33:57Z",
+  "generated": "2026-12-13T23:55:03Z",
   "image": "pocket-id",
   "tags": {
     "latest-amd64": {
-      "app_version": "v3.0.0",
+      "app_version": "v3.1.0",
       "arch": "amd64",
-      "generated": "2026-12-11T20:33:22Z",
+      "generated": "2026-12-13T23:54:26Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -309,7 +309,7 @@
           {
             "name": "github.com/aws/aws-sdk-go-v2",
             "purl": "",
-            "version": "v1.48.2"
+            "version": "v1.49.0"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream",
@@ -319,32 +319,32 @@
           {
             "name": "github.com/aws/aws-sdk-go-v2/config",
             "purl": "",
-            "version": "v1.33.23"
+            "version": "v1.33.26"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/credentials",
             "purl": "",
-            "version": "v1.21.5"
+            "version": "v1.21.7"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/feature/ec2/imds",
             "purl": "",
-            "version": "v1.20.11"
+            "version": "v1.20.12"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/internal/configsources",
             "purl": "",
-            "version": "v1.5.14"
+            "version": "v1.5.15"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/internal/endpoints/v2",
             "purl": "",
-            "version": "v2.8.14"
+            "version": "v2.8.15"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/internal/v4a",
             "purl": "",
-            "version": "v1.5.14"
+            "version": "v1.5.15"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding",
@@ -354,47 +354,47 @@
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/internal/checksum",
             "purl": "",
-            "version": "v1.11.15"
+            "version": "v1.11.16"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/internal/presigned-url",
             "purl": "",
-            "version": "v1.14.14"
+            "version": "v1.14.15"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/internal/s3shared",
             "purl": "",
-            "version": "v1.20.14"
+            "version": "v1.20.15"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/s3",
             "purl": "",
-            "version": "v1.117.0"
+            "version": "v1.117.1"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/signin",
             "purl": "",
-            "version": "v1.14.2"
+            "version": "v1.14.3"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/sso",
             "purl": "",
-            "version": "v1.39.7"
+            "version": "v1.39.8"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/ssooidc",
             "purl": "",
-            "version": "v1.44.7"
+            "version": "v1.44.8"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/sts",
             "purl": "",
-            "version": "v1.53.2"
+            "version": "v1.54.0"
           },
           {
             "name": "github.com/aws/smithy-go",
             "purl": "",
-            "version": "v1.28.11"
+            "version": "v1.28.13"
           },
           {
             "name": "github.com/beorn7/perks",
@@ -449,7 +449,7 @@
           {
             "name": "github.com/dunglas/go-urlpattern",
             "purl": "",
-            "version": "v1.0.1"
+            "version": "v1.2.0"
           },
           {
             "name": "github.com/dunglas/httpsfv",
@@ -619,12 +619,12 @@
           {
             "name": "github.com/italypaleale/francis",
             "purl": "",
-            "version": "v0.3.0"
+            "version": "v0.4.0"
           },
           {
             "name": "github.com/italypaleale/go-kit",
             "purl": "",
-            "version": "v1.9.0"
+            "version": "v1.9.1"
           },
           {
             "name": "github.com/italypaleale/go-sql-utils",
@@ -774,7 +774,7 @@
           {
             "name": "github.com/ncruces/go-strftime",
             "purl": "",
-            "version": "v1.1.0"
+            "version": "v1.2.0"
           },
           {
             "name": "github.com/openzipkin/zipkin-go",
@@ -874,7 +874,7 @@
           {
             "name": "github.com/quic-go/webtransport-go",
             "purl": "",
-            "version": "v0.13.0"
+            "version": "v0.14.0"
           },
           {
             "name": "github.com/remyoudompheng/bigfft",
@@ -1094,7 +1094,7 @@
           {
             "name": "go.opentelemetry.io/otel/sdk/log",
             "purl": "",
-            "version": "v1.47.0"
+            "version": "v1.48.0"
           },
           {
             "name": "go.opentelemetry.io/otel/sdk/metric",
@@ -1134,7 +1134,7 @@
           {
             "name": "golang.org/x/exp",
             "purl": "",
-            "version": "v0.0.0-20261124000051-d6646c509b6d"
+            "version": "v0.0.0-20261201173642-769317750722"
           },
           {
             "name": "golang.org/x/image",
@@ -1224,7 +1224,7 @@
           {
             "name": "modernc.org/libc",
             "purl": "",
-            "version": "v1.82.14"
+            "version": "v1.83.0"
           },
           {
             "name": "modernc.org/mathutil",
@@ -1239,7 +1239,7 @@
           {
             "name": "modernc.org/sqlite",
             "purl": "",
-            "version": "v1.63.0"
+            "version": "v1.64.0"
           },
           {
             "name": "stdlib",
@@ -2557,9 +2557,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "2.19.3",
+      "app_version": "2.19.3_1",
       "arch": "amd64",
-      "generated": "2026-12-11T19:57:53Z",
+      "generated": "2026-12-13T23:03:15Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2848,7 +2848,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pocket-id",
-            "version": "2.19.3"
+            "version": "2.19.3_1"
           }
         ],
         "go": [
@@ -3820,7 +3820,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           }
         ],
         "java": [],
