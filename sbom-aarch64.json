@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-16T12:43:18Z",
+  "generated": "2026-12-16T22:12:26Z",
   "image": "pocket-id",
   "tags": {
     "latest-aarch64": {
-      "app_version": "v3.1.0",
+      "app_version": "v3.2.0",
       "arch": "aarch64",
-      "generated": "2026-12-16T12:40:21Z",
+      "generated": "2026-12-16T22:09:22Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1271,7 +1271,7 @@
     "pkg-aarch64": {
       "app_version": "2.19.3_1",
       "arch": "aarch64",
-      "generated": "2026-12-16T12:40:25Z",
+      "generated": "2026-12-16T22:09:27Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2559,7 +2559,7 @@
     "pkg-latest-aarch64": {
       "app_version": "2.19.2",
       "arch": "aarch64",
-      "generated": "2026-12-16T12:40:29Z",
+      "generated": "2026-12-16T22:09:31Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
