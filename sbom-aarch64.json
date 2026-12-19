@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-16T22:12:26Z",
+  "generated": "2026-12-19T11:43:07Z",
   "image": "pocket-id",
   "tags": {
     "latest-aarch64": {
       "app_version": "v3.2.0",
       "arch": "aarch64",
-      "generated": "2026-12-16T22:09:22Z",
+      "generated": "2026-12-19T11:40:31Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1271,7 +1271,7 @@
     "pkg-aarch64": {
       "app_version": "2.19.3_1",
       "arch": "aarch64",
-      "generated": "2026-12-16T22:09:27Z",
+      "generated": "2026-12-19T11:40:35Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2557,9 +2557,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "2.19.2",
+      "app_version": "2.19.3_1",
       "arch": "aarch64",
-      "generated": "2026-12-16T22:09:31Z",
+      "generated": "2026-12-19T11:40:40Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2806,7 +2806,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -2848,7 +2848,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pocket-id",
-            "version": "2.19.2"
+            "version": "2.19.3_1"
           }
         ],
         "go": [
@@ -3705,7 +3705,12 @@
           {
             "name": "golang.org/x/crypto",
             "purl": "",
-            "version": "v0.58.0"
+            "version": "v0.59.0"
+          },
+          {
+            "name": "golang.org/x/crypto/openpgp",
+            "purl": "",
+            "version": "v0.1.0-deprecated"
           },
           {
             "name": "golang.org/x/exp",
@@ -3730,17 +3735,17 @@
           {
             "name": "golang.org/x/sync",
             "purl": "",
-            "version": "v0.24.0"
+            "version": "v0.25.0"
           },
           {
             "name": "golang.org/x/sys",
             "purl": "",
-            "version": "v0.49.0"
+            "version": "v0.50.0"
           },
           {
             "name": "golang.org/x/text",
             "purl": "",
-            "version": "v0.43.0"
+            "version": "v0.44.0"
           },
           {
             "name": "golang.org/x/time",
@@ -3815,7 +3820,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           }
         ],
         "java": [],
@@ -3829,14 +3834,14 @@
       "summary": {
         "dotnet": 0,
         "freebsd": 41,
-        "go": 193,
+        "go": 194,
         "java": 0,
         "node": 0,
         "php": 0,
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 234
+        "total": 235
       }
     }
   }
